@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/pay.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/pay",
+      "dest": "/api/pay.js"
+    }
+  ]
+}
